@@ -1,0 +1,18 @@
+{
+  "name": "delia-procurement-monitor",
+  "version": "1.0.0",
+  "description": "Automated SAM.gov procurement monitoring for Delia Distributing Inc.",
+  "main": "src/index.js",
+  "scripts": {
+    "deploy": "wrangler deploy",
+    "dev": "wrangler dev",
+    "tail": "wrangler tail",
+    "scan": "curl https://delia-procurement-monitor.$(wrangler whoami --json | jq -r .account.name).workers.dev/scan",
+    "brief": "curl https://delia-procurement-monitor.$(wrangler whoami --json | jq -r .account.name).workers.dev/brief",
+    "db-init": "wrangler d1 execute delia-procurement --file=schema.sql"
+  },
+  "keywords": ["cloudflare-workers", "sam-gov", "procurement", "defense"],
+  "author": "Delia Distributing Inc.",
+  "license": "UNLICENSED",
+  "private": true
+}

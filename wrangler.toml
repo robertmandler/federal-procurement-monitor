@@ -1,0 +1,13 @@
+name = "delia-procurement-monitor"
+account_id = "YOUR_CLOUDFLARE_ACCOUNT_ID"
+main = "src/index.js"
+compatibility_date = "2024-12-16"
+keep_vars = true
+
+[[d1_databases]]
+binding = "DB"
+database_name = "delia-procurement"
+database_id = "YOUR_D1_DATABASE_ID"
+
+[triggers]
+crons = ["0 */6 * * *", "0 12 * * SUN"]

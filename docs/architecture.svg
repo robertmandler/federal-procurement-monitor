@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 420" width="980" height="420" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#44546a"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="980" height="420" fill="#ffffff"/>
+  <text x="20" y="22" font-size="13" fill="#44546a" font-weight="600">SOURCES</text>
+  <g font-size="14" fill="#1f2a37">
+    <rect x="20" y="34" width="220" height="44" rx="6" fill="#eef3f8" stroke="#9fb3c8"/><text x="130" y="61" text-anchor="middle">SAM.gov opportunities</text>
+    <rect x="20" y="92" width="220" height="44" rx="6" fill="#eef3f8" stroke="#9fb3c8"/><text x="130" y="119" text-anchor="middle">DLA parts requests</text>
+    <rect x="20" y="150" width="220" height="44" rx="6" fill="#eef3f8" stroke="#9fb3c8"/><text x="130" y="177" text-anchor="middle">Contract awards</text>
+    <rect x="20" y="208" width="220" height="44" rx="6" fill="#eef3f8" stroke="#9fb3c8"/><text x="130" y="235" text-anchor="middle">SOFWERX events</text>
+    <rect x="20" y="266" width="220" height="44" rx="6" fill="#eef3f8" stroke="#9fb3c8"/><text x="130" y="293" text-anchor="middle">AFRL Munitions notices</text>
+  </g>
+  <g stroke="#44546a" stroke-width="1.5" fill="none" marker-end="url(#a)">
+    <path d="M240 56 H298"/><path d="M240 114 H298"/><path d="M240 172 H298"/><path d="M240 230 H298"/><path d="M240 288 H298"/>
+  </g>
+  <rect x="300" y="34" width="380" height="276" rx="8" fill="#fff8ec" stroke="#d9a441"/>
+  <text x="490" y="60" text-anchor="middle" font-size="14" font-weight="600" fill="#7a5200">Cloudflare Worker, every 6 hours</text>
+  <g font-size="14" fill="#1f2a37">
+    <rect x="330" y="78" width="320" height="44" rx="6" fill="#ffffff" stroke="#d9a441"/><text x="490" y="105" text-anchor="middle">Drop items already seen</text>
+    <rect x="330" y="152" width="320" height="44" rx="6" fill="#ffffff" stroke="#d9a441"/><text x="490" y="179" text-anchor="middle">Claude scores each item 1 to 10</text>
+    <rect x="330" y="226" width="320" height="44" rx="6" fill="#ffffff" stroke="#d9a441"/><text x="490" y="253" text-anchor="middle">Keep items scoring 5 or more</text>
+  </g>
+  <g stroke="#44546a" stroke-width="1.5" fill="none" marker-end="url(#a)">
+    <path d="M490 122 V150"/><path d="M490 196 V224"/><path d="M490 270 V346"/>
+    <path d="M650 370 H845 V196"/><path d="M845 118 V80"/>
+  </g>
+  <g font-size="14" fill="#1f2a37">
+    <rect x="330" y="348" width="320" height="44" rx="6" fill="#eef7ee" stroke="#7fb07f"/><text x="490" y="375" text-anchor="middle">D1 database</text>
+    <rect x="730" y="120" width="230" height="74" rx="6" fill="#f3eefb" stroke="#a48bd1"/>
+    <text x="845" y="150" text-anchor="middle" font-weight="600">Sunday brief</text>
+    <text x="845" y="174" text-anchor="middle" font-size="13">top 5 items scoring 7 or more</text>
+    <rect x="730" y="34" width="230" height="44" rx="6" fill="#f3eefb" stroke="#a48bd1"/><text x="845" y="61" text-anchor="middle">Email to the owner</text>
+  </g>
+</svg>
